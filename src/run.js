@@ -48,7 +48,7 @@ function articleTitle(articleHtml) {
 
 async function summarize(systemPrompt, articleUrl, title, body) {
   if (!process.env.OPENAI_API_KEY) throw new Error('Falta OPENAI_API_KEY. Configurala como secreto de GitHub Actions.');
-  const model = process.env.OPENAI_MODEL || 'gpt-5.4-nano';
+  const model = process.env.OPENAI_MODEL || 'gpt-6-luna';
   const response = await fetch(OPENAI_RESPONSES_URL, {
     method: 'POST',
     headers: {
